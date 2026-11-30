@@ -1,5 +1,5 @@
 const API_URL =
-    "https://api.github.com/repos/artemeremeev29-dotcom/AEMP-Windows/releases?per_page=100";
+    "https://aemp-api.netlify.app/.netlify/functions/github?action=windows_releases";
 
 const latestVersion = document.getElementById("windowsLatestVersion");
 const latestBadge = document.getElementById("windowsLatestVersionBadge");
